@@ -14,7 +14,9 @@ If you don't use NUnit or don't need the attributes you should install this libr
 
 ## AutoMockFixture.NUnit3
 
-This is a library that is only to add C# 11 generic attribute support on NUnit `TestCase` attributes.
+This is a library to add generic method support for the NUnit `TestCase` and `TestCaseSource` so you can use a test method that is generic.
+
+In C# 11 generic attribtues were added so you can use the `TestCase` generic version of the attributes.
 
 This library doesn't depend on AutoMockFixture and can be installed alone, but if you install `AutoMockFixture.NUnit3.Moq4` you don't need to install this separatly
 
