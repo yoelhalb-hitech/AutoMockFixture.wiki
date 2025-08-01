@@ -10,7 +10,7 @@ A core improvemnt is the support for Mocking, while AutoFixture does provide som
 
 AutoMockFixture however provides built in support for building Mock objects (using our AutoMock) and object graphs of Mock objects as well and many variants of it, and others.
 
-Here are a list of general added features:
+Here is a list of general added features:
 * Setting up `internal` properties and fields (which AutoFixture doesn't do)
 * Allows building an object graph that contains circular references (which isn't allowed in AutoFixture)
 * Accessing objects deep down a graph chain (for more granular setup and verification) by type and also with a simplified path syntax, even if the object doesn't naturally provide access (such as ctor arguments)
