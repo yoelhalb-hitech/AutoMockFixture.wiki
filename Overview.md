@@ -45,54 +45,5 @@ Here are some of the added features:
 
 And others
 
-# What is UnitFixture
 
-`UnitFixture` is an AutoMockFixture specifically designed for the general case of a unit test which typically needs all dependencies to be mocked, while the SUT should not be mocked so it can be tested easily.
 
-Also the default for the mocks is the not callBase, so not to be bothered with the internals of the depdencies.
-
-Note however that all of these are customizable.
-
-# What is IntegrationFixture
-
-`IntegrationFixture` is better for integration tests where we try not to Mock objects unless obsoletely necessary, and when it does the default is to callBase.
-
-This is an a sense closer to how AutoFixture works.
-
-However you can easily specify when an object should by Mocked via settings (such as `AutoMockTypeControl`), methods (such as `CreateAutoMock`), and attributes.
-
-Note however that all of these are customizable.
-
-# What packages/libraries are available as part of AutoMockFixture?
-
-## AutoMockFixture
-
-This is the core logic of the fixture handling and is used by the other libraries that build on it.
-
-You should typically not have to install this library directly.
-
-## AutoMockFixture.Moq4
-
-This is the library that provided the `AutoMock` object and all of its logic, as well as integrating it with AutoMockFixture.
-
-If you don't use NUnit or don't need the attributes you should install this library.
-
-## AutoMockFixture.NUnit3
-
-This is a library that is only to add C# 11 generic attribute support on NUnit `TestCase` attributes.
-
-This library doesn't depend on AutoMockFixture and can be installed alone, but if you install `AutoMockFixture.NUnit3.Moq4` you don't need to install this separatly
-
-## AutoMockFixture.NUnit3.Moq4
-
-This provides support for specifying attributes on parameters of test methods so to be able to automatically get injected.
-
-This supports only NUnit3 currently.
-
-Installing this library should automatically install all others (besides the `AutoMockFixture.AnalyzerAndCodeCompletion`).
-
-## AutoMockFixture.AnalyzerAndCodeCompletion
-
-This package is a development package providing analyzers for ensuring best practices and preventing bugs.
-
-It also provides some support for IntelliSense for the path system strings
